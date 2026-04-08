@@ -1,0 +1,8 @@
+|-- Python
+    |-- 01_Time_Converter.py
+    |-- 02_Remove_Duplicates.py
+|-- Spreadsheets
+    |-- PlatinumRx .xlsx
+|-- SQL
+    |-- 01_Hotel_System.sql
+    |-- 02_Clinic_System.sql
